@@ -1,0 +1,24 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../../../../Projects/VS Code Projects/NicolasMerino-HomeworkFolder"
+		},
+		{
+			"name": "Hello_World",
+			"path": "../../Hello_World"
+		},
+		{
+			"name": "Screen_Test",
+			"path": "../../Screen_Test"
+		},
+		{
+			"name": "Elecrow_Epaper_Test",
+			"path": "../../Elecrow_Epaper_Test"
+		},
+		{
+			"name": "Settings_Menu",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
